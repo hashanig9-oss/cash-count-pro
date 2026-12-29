@@ -1,0 +1,15 @@
+<!doctype html><html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CASH COUNT PRO</title><meta name="theme-color" content="#0c1a33"><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="css/style.css"></head>
+<body><header><h1>CASH COUNT PRO</h1><p>Numërimi inteligjent i parave</p></header>
+<main>
+<section id="home"><p>Sot</p><output id="today" class="big">0,00 €</output><dl id="stats"></dl><button data-go="count" class="primary">Numëro paratë</button></section>
+<section id="count" hidden><h2>Numërim manual</h2><div id="rows"></div>
+<label>Bakshishi i përfshirë (€)<input id="tip" inputmode="decimal" placeholder="0,00"></label>
+<label>Shënim<input id="note"></label><dl id="sum"></dl><p id="err" role="alert"></p>
+<button id="save" class="primary">Konfirmo dhe ruaj</button><button id="reset">Zbraz numërimin</button></section>
+<section id="history" hidden><h2>Historia</h2><input type="date" id="filter" aria-label="Kërko sipas datës"><div id="list"></div></section>
+<section id="settings" hidden><h2>Cilësimet</h2><p>Njohja automatike nga fotografia ende nuk është ndërtuar. Numëro me dorë.</p>
+<button id="backup">Shkarko kopjen rezervë</button><label>Rikthe nga kopja (JSON)<input type="file" id="restore" accept=".json"></label></section>
+</main>
+<nav><button data-go="home">Ballina</button><button data-go="count" class="main">Numëro</button><button data-go="history">Historia</button><button data-go="settings">Cilësimet</button></nav>
+<script type="module" src="js/app.js"></script></body></html>
